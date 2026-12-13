@@ -1,0 +1,114 @@
+
+
+
+body {
+    background-color: #FCE4EC !important;
+    font-family: Arial, sans-serif;
+    color: darkred;
+    margin: 20px;
+}
+
+h1 {
+    color: purple;
+    font-size: 36px;
+    text-align: center;
+    border: 2px solid purple;
+    border-radius: 15px;
+    padding: 15px;
+}
+
+h2 {
+    color: purple;
+    font-size: 26px;
+}
+
+p {
+    color: darkred;
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+ul {
+    color: darkred;
+    font-size: 18px;
+    line-height: 1.8;
+}
+
+a {
+    color: purple;
+    font-size: 18px;
+}
+.card {
+    background-color: white;
+    padding: 25px;
+    margin: 20px;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+.card {
+    transition: transform 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+.card-container {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.card {
+    flex: 1;
+    min-width: 220px;
+}
+
+/* Mobile responsive design */
+
+@media screen and (max-width: 600px) {
+
+    body {
+        margin: 10px;
+    }
+
+    h1 {
+        font-size: 28px;
+    }
+
+    .card-container {
+        flex-direction: column;
+    }
+
+    .card {
+        width: auto;
+        margin: 10px;
+    }
+}
+
+/* Navigation Bar */
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: white;
+    padding: 15px 25px;
+    border-radius: 15px;
+    margin-bottom: 25px;
+}
+
+.logo {
+    color: purple;
+    margin: 0;
+}
+
+.nav-links a {
+    color: purple;
+    text-decoration: none;
+    margin-left: 20px;
+    font-weight: bold;
+}
+
+.nav-links a:hover {
+    color: darkred;
+}
