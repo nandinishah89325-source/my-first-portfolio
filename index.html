@@ -6,7 +6,6 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
     <nav class="navbar">
 
@@ -20,7 +19,9 @@
 
 </nav>
 
-    <h1>Hello World!</h1>
+    <h1 id="mainHeading">My Portfolio</h1>
+    <button id="changeButton">Click Me!</button>
+    <button id="colorButton">Change Background</button>
 
     <p>Welcome to my first website.</p>
     <div class="card-container">
@@ -32,7 +33,7 @@
 
 </div> 
 
-    <div class="card">
+    
     <div class="card" id="hobbies">
     <ul>
         <li>I love listening to BTS songs</li>
@@ -43,14 +44,67 @@
     </ul>
 </div>
 
-    <div class="card">
-    <div class="card" id="career">
+   <div class="card" id="career">
     <p>I want to become a Frontend Developer.</p>
 </div>
-    </div>
+
+</div>
+
+<p id="myMessage">I am learning frontend development!</p>
+
+<button id="hideButton">Hide Message</button>
+<button id="showButton">Show Message</button>
+<h2>My First Form</h2>
+
+<div class="card">
+    <input
+        type="text"
+        id="userName"
+        placeholder="Enter your name"
+    >
+
+    <button id="submitButton">Submit</button>
+
+    <p id="output"></p>
+</div>
 <a href="https://www.google.com">
     Visit Google
 </a>
+<h2>My First Calculator</h2>
 
+<div class="card">
+    <input type="number" id="num1" placeholder="Enter first number">
+
+    <input type="number" id="num2" placeholder="Enter second number">
+
+    <button id="addButton">Add Numbers</button>
+    <button id="subtractButton">Subtract</button>
+
+<button id="multiplyButton">Multiply</button>
+
+<button id="divideButton">Divide</button>
+
+    <p id="result"></p>
+</div>
+<h2>My Favourite Skills</h2>
+
+<div class="card">
+    <ul id="skillsList"></ul>
+    <input type="text" id="newSkill" placeholder="Enter a new skill">
+
+<button id="addSkillButton">Add Skill</button>
+</div>
+<h2>My To-Do List</h2>
+
+<div class="card">
+
+    <input type="text" id="taskInput" placeholder="Enter your task">
+
+    <button id="addTaskButton">Add Task</button>
+
+    <ul id="taskList"></ul>
+
+</div>
+<script src="script.js"></script>
 </body>
 </html>
